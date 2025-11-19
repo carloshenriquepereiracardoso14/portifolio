@@ -1,0 +1,71 @@
+.modal-curriculo {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    border-radius: 14px;
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(3px);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+    box-shadow: 0 0 10px rgba(255, 255, 255, .3);
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    display: none;
+    flex-direction: column;
+    transition: all .5s ease-in-out;
+    gap: 20px;
+    border: 2px solid dodgerblue;
+}
+
+.modal-curriculo.ativo {
+    display: flex;
+    transition: all .5s ease-in-out;
+}
+
+.modal-curriculo h1 {
+    color: #fff;
+}
+
+.modal-curriculo a {
+    text-decoration: none;
+    color: #fff;
+    transition: opacity .3s ease-in-out;
+}
+
+.modal-curriculo a:hover {
+    opacity: .8;
+}
+
+.btn-modal-curriculo {
+    cursor: pointer;
+}
+
+.download-curriculo{
+    width: 100%;
+    height: 50px;
+    border-radius: 12px;
+    background: dodgerblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    gap: 20px;
+}
+
+.btn-close-modal {
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform .4s ease-in-out;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+.btn-close-modal:hover {
+    transform: rotate(360deg);
+}

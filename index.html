@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortFólio</title>
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Fonte Material Symbols -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+    <!-- Ícone do site -->
+    <link rel="shortcut icon" href="./img/user.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <header>
+        <nav class="menu">
+            <a href="#apresentacao">Início</a>
+            <a href="#projetos">Projetos</a>
+            <button class="btn">=</button>
+        </nav>
+    </header>
+
+    <main>
+        <span class="material-symbols-outlined btn-estrela" id="btn-estrela">star</span>
+
+        <div id="sky"></div>
+
+        <section class="apresentacao" id="apresentacao">
+            <div class="cont-editar-estrela">
+                <p>Digite a quantidade de estrelas que quer gerar <span class="material-symbols-outlined">
+                        arrow_downward
+                    </span></p>
+                <input type="number" class="valorEstrela">
+                <button onclick="salvarQtd();">gerar</button>
+                <p><span class="material-symbols-outlined close-modal-qtdEstrela">cancel</span></p>
+            </div>
+
+            <!-- MODAL DO CURRÍCULO -->
+            <div class="modal-curriculo">
+                <h1>Curriculo</h1>
+
+                <a class="download-curriculo" href="./curriculo/CarlosHenrique_PereiraCardoso_Currículo.pdf" download>
+                    Download <span class="material-symbols-outlined">download</span>
+                </a>
+
+                <span class="material-symbols-outlined btn-close-modal">
+                    cancel
+                </span>
+            </div>
+
+            <!-- CARD PRINCIPAL -->
+            <div class="card">
+                <h1>Carlos <br> Henrique</h1>
+                <p>tenho 20 anos, sou fã do desenvolvimento web frontend.</p>
+                <a href="#projetos">
+                    <span class="material-symbols-outlined">arrow_drop_down</span>
+                </a>
+            </div>
+
+            <!-- SEÇÃO SOBRE -->
+            <div class="apresentacao-txt">
+                <div class="caixa">
+
+                    <h3>Sobre mim</h3>
+                    <p>Sou estudante do curso análise e desenvolvimento de sistemas pela Estácio</p>
+                    <a class="btn-modal-curriculo">Saiba mais ></a>
+                </div>
+
+                <div class="caixa">
+                    <h3>Linguagens desenvolvidas</h3>
+                    <div class="img-linguagens">
+                        <img src="img/python.png" alt="python">
+                        <img src="img/html.png" alt="html">
+                        <img src="img/css.png" alt="css">
+                        <img src="img/js.png" alt="javascript">
+                    </div>
+                </div>
+
+                <div class="caixa">
+                    <h3>Links redes socias</h3>
+                    <div class="redes-socias">
+                        <a href="https://github.com/carloshenriquepereiracardoso14">
+                            <img src="./img/github.png" alt="github">
+                        </a>
+                        <a href="https://www.instagram.com/cardoso_carloss">
+                            <img src="./img/instagram.png" alt="instagram">
+                        </a>
+                        <a href="https://www.linkedin.com/in/carlos-henrique-835659232/">
+                            <img src="./img/linkedin.png" alt="linkedin">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <center>
+            <h1 class="titulo-projeto-cont" id="projetos">Alguns do meus projetos</h1>
+        </center>
+
+        <!-- PROJETOS -->
+        <section class="projetos">
+
+            <div class="cont-card-projeto">
+
+                <!-- Relógio -->
+                <div class="card-projeto" data-title="Relógio" data-desc="Relógio web feito em HTML, CSS e JavaScript."
+                    data-img="./img/back-projetos/relogio.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/relogio/blob/master/index.html">
+
+                    <img src="./img/back-projetos/relogio.jpg" alt="Relógio">
+                    <h3>Relógio</h3>
+                </div>
+
+                <!-- Joker -->
+                <div class="card-projeto" data-title="The Joker"
+                    data-desc="Site feito para o lançamento do filme em HTML e CSS."
+                    data-img="./img/back-projetos/joker.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/the-joker/blob/main/index.html">
+
+                    <img src="./img/back-projetos/joker.jpg" alt="Joker">
+                    <h3>The Joker</h3>
+                </div>
+
+                <!-- Moana -->
+                <div class="card-projeto" data-title="Moana"
+                    data-desc="Projeto inspirado no lançamento do filme, feito em HTML e CSS."
+                    data-img="./img/back-projetos/moana.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/moana/blob/master/index.html">
+
+                    <img src="./img/back-projetos/moana.jpg" alt="Moana">
+                    <h3>Moana</h3>
+                </div>
+
+                <!-- From -->
+                <div class="card-projeto" data-title="From"
+                    data-desc="Site criado para divulgação da temporada da série From. Feito com HTML, CSS e JavaScript."
+                    data-img="./img/back-projetos/from.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/from/blob/master/index.html">
+
+                    <img src="./img/back-projetos/from.jpg" alt="From">
+                    <h3>From</h3>
+                </div>
+
+                <!-- Login -->
+                <div class="card-projeto" data-title="Login"
+                    data-desc="Template de login moderno feito em HTML, CSS e JavaScript."
+                    data-img="./img/back-projetos/login.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/login/blob/master/index.html">
+
+                    <img src="./img/back-projetos/login.jpg" alt="Login">
+                    <h3>Login</h3>
+                </div>
+
+                <!-- Restaurante -->
+                <div class="card-projeto" data-title="Gestão de Reservas"
+                    data-desc="Aplicação em Python para gerenciamento de clientes e reservas de restaurante."
+                    data-img="./img/back-projetos/restaurante.jpg"
+                    data-link="https://github.com/carloshenriquepereiracardoso14/restaurante">
+
+                    <img src="./img/back-projetos/restaurante.jpg" alt="Restaurante">
+                    <h3>Gestão de Reservas</h3>
+                </div>
+
+                <!-- Todo List -->
+                <div class="card-projeto" data-title="Todo List"
+                    data-desc="Aplicação de lista de tarefas feita com Flask e SQLite."
+                    data-img="./img/back-projetos/todolist.jpg"
+                    data-link="https://b227d36f-85c6-4ca3-a6c4-4a730a9ec81b-00-3jhz0v9x9w1iw.spock.replit.dev:3000/">
+
+                    <img src="./img/back-projetos/todolist.jpg" alt="Todo List">
+                    <h3>Todo List</h3>
+                </div>
+
+                <!-- Pokedex -->
+                <div class="card-projeto" data-title="Pokedex"
+                    data-desc="Pokedex feita consumindo API para buscar e exibir pokémons. HTML, CSS e JS."
+                    data-img="./img/back-projetos/back-pokedex.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/pokedex/blob/master/index.html">
+
+                    <img src="./img/back-projetos/back-pokedex.jpg" alt="Pokedex">
+                    <h3>Pokedex</h3>
+                </div>
+
+                <!-- Conversor de moedas -->
+                <div class="card-projeto" data-title="Conversor de Moedas"
+                    data-desc="Conversor de moedas em tempo real consumindo API."
+                    data-img="./img/back-projetos/back-conversor.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/conversor-moedas/blob/master/index.html">
+
+                    <img src="./img/back-projetos/back-conversor.jpg" alt="Conversor de Moedas">
+                    <h3>Conversor de Moedas</h3>
+                </div>
+
+                <!-- Conversor de temperatura -->
+                <div class="card-projeto" data-title="Conversor de Temperatura"
+                    data-desc="Conversor de temperatura em JavaScript."
+                    data-img="./img/back-projetos/back-temperatura.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/conversor-temperatura/blob/master/index.html">
+
+                    <img src="./img/back-projetos/back-temperatura.jpg" alt="Conversor de Temperatura">
+                    <h3>Conversor de Temperatura</h3>
+                </div>
+
+                <!-- Calculadora -->
+                <div class="card-projeto" data-title="Calculadora"
+                    data-desc="Calculadora de operações básicas, feita em JavaScript."
+                    data-img="./img/back-projetos/back-calc.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/calculadora/blob/master/index.html">
+
+                    <img src="./img/back-projetos/back-calc.jpg" alt="Calculadora">
+                    <h3>Calculadora</h3>
+                </div>
+
+                <!-- Loja Tech -->
+                <div class="card-projeto" data-title="Loja Tech"
+                    data-desc="Loja Tech criada para apresentar novos produtos Apple."
+                    data-img="./img/back-projetos/back-tech.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/loja-tech/blob/master/index.html">
+
+                    <img src="./img/back-projetos/back-tech.jpg" alt="Loja Tech">
+                    <h3>Loja Tech</h3>
+                </div>
+
+                <!-- Card Tênis -->
+                <div class="card-projeto" data-title="Card Tênis" data-desc="Card estilizado apresentando um tênis."
+                    data-img="./img/back-projetos/back-tenis.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/card-tenis/blob/master/index.html">
+
+                    <img src="./img/back-projetos/back-tenis.jpg" alt="Card Tênis">
+                    <h3>Card Tênis</h3>
+                </div>
+
+                <!-- Abas Interativas -->
+                <div class="card-projeto" data-title="Abas Interativas"
+                    data-desc="Sistema de abas dinâmicas que alternam conteúdo ao clicar."
+                    data-img="./img/back-projetos/back-abas.jpg"
+                    data-link="https://htmlpreview.github.io/?https://github.com/carloshenriquepereiracardoso14/abas-interativa/blob/master/index.html">
+
+                    <img src="./img/back-projetos/back-abas.jpg" alt="Abas Interativas">
+                    <h3>Abas Interativas</h3>
+                </div>
+
+                <!-- App Mobile Print Art -->
+                <div class="card-projeto" data-title="Print Art" data-desc="App mobile feito para uma gráfica."
+                    data-img="./img/back-projetos/back-printart.jpg"
+                    data-link="https://github.com/carloshenriquepereiracardoso14/print-art">
+
+                    <img src="./img/back-projetos/back-printart.jpg" alt="Abas Interativas">
+                    <h3>Print Art</h3>
+                </div>
+
+                <!-- Mario Task -->
+                <div class="card-projeto" data-title="Mario Task" data-desc="Criador de tarefas temático"
+                    data-img="./img/back-projetos/back-mario.jpg"
+                    data-link="https://carloshenriquepereiracardoso14.github.io/mario_tsk/">
+
+                    <img src="./img/back-projetos/back-mario.jpg" alt="Abas Interativas">
+                    <h3>Mario Task</h3>
+                </div>
+
+                <!-- Slice Hero -->
+                <div class="card-projeto" data-title="Print Art" data-desc="Contador de fatias de pizza comidas em um rodízio."
+                    data-img="./img/back-projetos/back-pizza.jpg"
+                    data-link="https://carloshenriquepereiracardoso14.github.io/contador-pizza/">
+
+                    <img src="./img/back-projetos/back-pizza.jpg" alt="Abas Interativas">
+                    <h3>Slice Hero</h3>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="modal-projeto" id="modal-projeto">
+            <div class="modal-content">
+                <span class="close-modal">×</span>
+                <img id="modal-img" alt="">
+                <h2 id="modal-title"></h2>
+                <p id="modal-desc"></p>
+                <a id="modal-link" target="_blank">Acessar projeto</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/js.js"></script>
+    <script src="js/estrela.js"></script>
+    <script src="js/modal-projeto.js"></script>
+    <script src="js/modal-estrela.js"></script>
+
+</body>
+
+</html>
