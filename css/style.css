@@ -236,7 +236,8 @@ main {
 
 .img-linguagens img {
     width: 28px;
-    height: auto;
+    background-size: cover;
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.4));
 }
 
 .redes-socias {
